@@ -1,0 +1,19 @@
+index.html
+  s_8fe18849fad3bd::t_683370503ae4c0 1-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "422ce5dfc3acee059e8ec85cfb09536ef2b84703",
+  "prompts": {},
+  "sessions": {
+    "s_8fe18849fad3bd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d01b0b81-95a7-4766-90f2-b303c212cc3f",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Warhammer2000 <97165890+Warhammer2000@users.noreply.github.com>"
+    }
+  }
+}
